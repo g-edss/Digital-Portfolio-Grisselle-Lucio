@@ -148,9 +148,9 @@
       "slug": "web-360-calidad",
       "detail": {
         "tagline": "Plataforma web para gestionar el sistema de calidad institucional de la FIME-UANL, sustituto de QualityWeb360.",
-        "status": "Entregado el 30 de noviembre de 2026 (versión 0.1.0)",
+        "status": "Entregado el 30 de noviembre de 2026",
         "overview": "WEB 360 de Calidad centraliza en una sola aplicación el control de documentos y registros, los procesos de la organización, las auditorías internas con sus hallazgos, las acciones correctivas y preventivas, las juntas con sus acuerdos y los indicadores de desempeño. Sustituye el manejo manual o disperso de la información de calidad por un flujo controlado y trazable.",
-        "myRole": "Participé en el desarrollo en equipo de la aplicación (cuatro integrantes, a cargo de la Ing. Valeria Diaz). Mi aportación principal fue el control de acceso por roles en el frontend: la navegación y las vistas dinámicas que cambian según el rol y los permisos del usuario.",
+        "myRole": "Participé en el desarrollo en equipo de la aplicación. Mi aportación principal fue el control de acceso por roles en el frontend: la navegación y las vistas dinámicas que cambian según el rol y los permisos del usuario.",
         "stats": [
           {
             "value": "134",
@@ -317,7 +317,7 @@
             "description": "Gotenberg convierte documentos de Office e imágenes a PDF, y cada versión guarda una huella SHA-256 para verificar su integridad."
           }
         ],
-        "deliverable": "El proyecto se entregó con una documentación técnica de 90 páginas que cubre la instalación, la operación, el modelo de datos, el catálogo de la API y la guía para extender el sistema, con la que el equipo receptor puede operarlo sin depender del equipo inicial.",
+        "deliverable": "El proyecto se entregó con una documentación técnica que cubre la instalación, la operación, el modelo de datos, el catálogo de la API y la guía para extender el sistema, con la que el equipo receptor puede operarlo sin depender del equipo inicial.",
         "gallery": [
           {
             "src": "/assets/web360/inicio.webp",
@@ -386,13 +386,9 @@
       "detail": {
         "tagline": "Tienda en línea de discos con catálogo por artistas, géneros y ediciones especiales, carrito de compras y panel de administración.",
         "status": "Proyecto final del Laboratorio de Programación Web, FIME UANL (agosto - diciembre 2024)",
-        "overview": "CD Wonderland es una plataforma para comprar discos: el cliente explora el catálogo por artista, género o edición especial, guarda sus discos en un carrito, se registra y completa su compra con dirección de entrega y pago con tarjeta. El administrador mantiene el catálogo, consulta clientes y pedidos desde un panel propio. Lo desarrollamos en equipo (Equipo Rocket) en tres fases: diseño, base de datos y programación.",
-        "myRole": "Trabajé en las tres fases con mi equipo: el diseño de pantallas y flujo, la base de datos relacional en MySQL con phpMyAdmin y la programación de las interfaces responsivas con Bootstrap, conectadas a la base con PHP.",
+        "overview": "CD Wonderland es una plataforma para comprar discos: el cliente explora el catálogo por artista, género o edición especial, guarda sus discos en un carrito, se registra y completa su compra con dirección de entrega y pago con tarjeta. El administrador mantiene el catálogo, consulta clientes y pedidos desde un panel propio. Fue desarrollado en las fases de diseño, base de datos y programación.",
+        "myRole": "Desarrollé el diseño de pantallas y flujo, la base de datos relacional en MySQL con phpMyAdmin y la programación de las interfaces responsivas con Bootstrap, conectadas a la base con PHP.",
         "stats": [
-          {
-            "value": "3",
-            "label": "integrantes en el equipo"
-          },
           {
             "value": "10",
             "label": "tablas en la base de datos"
@@ -602,7 +598,7 @@
         "tagline": "Sistema web para administrar el proceso de venta y el inventario de la Lapidaria Aguirre, un negocio real de piedras.",
         "status": "Proyecto de Administración de Proyectos de Software, FIME UANL (agosto - diciembre 2025)",
         "overview": "ALKG2 busca agilizar las ventas y el control de existencias de la Lapidaria Aguirre. Los clientes consultan el catálogo de piedras, hacen su pedido directamente en la página y reciben un ticket digital, mientras que el administrador del negocio gestiona las piedras en existencia y los pedidos. Lo desarrollamos en equipo con metodología Scrum y con el dueño del negocio como asesor externo.",
-        "myRole": "Fui Product Owner del equipo. Configuré la base de datos relacional en MySQL con phpMyAdmin y escribí el script SQL principal que crea todas las tablas del sistema, y fui el contacto principal con el dueño de la Lapidaria Aguirre para levantar y validar los requisitos.",
+        "myRole": "Configuré la base de datos relacional en MySQL con phpMyAdmin y escribí el script SQL principal que crea todas las tablas del sistema.",
         "stats": [
           {
             "value": "7",
@@ -670,11 +666,11 @@
           },
           {
             "name": "Product Owner",
-            "description": "Mi rol: base de datos, script SQL principal y comunicación con el dueño."
+            "description": "Comunicación con el dueño."
           },
           {
             "name": "Developers y testers",
-            "description": "Cinco integrantes a cargo de interfaces, arquitectura de datos, carrito y ticket, y módulo de administrador."
+            "description": "Desarrollo de interfaces, arquitectura de datos, carrito y ticket, y módulo de administrador."
           }
         ],
         "architectureTitle": "Tecnologías y herramientas",
@@ -733,7 +729,7 @@
           }
         ],
         "deliverableTitle": "Entregables",
-        "deliverable": "El plan contempla una versión con al menos el 60% de la funcionalidad el 13 de octubre de 2025 y una versión final al 100%. También incluye un manual técnico y de usuario, y la capacitación de una persona del negocio en el uso del sistema.",
+        "deliverable": "Entrega del sistema final y manuales técnico y de usuario. La capacitación de una persona del negocio en el uso del sistema.",
         "gallery": [
           {
             "src": "/assets/alkg2/inicio.webp",
