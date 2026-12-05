@@ -1,0 +1,789 @@
+{
+  "visual": {
+    "navbar": {
+      "links": [
+        {
+          "label": "Habilidades",
+          "path": "/#skills"
+        },
+        {
+          "label": "Prácticas",
+          "path": "/#experience"
+        },
+        {
+          "label": "Proyectos",
+          "path": "/#projects"
+        },
+        {
+          "label": "Educación",
+          "path": "/#education"
+        },
+        {
+          "label": "Contacto",
+          "path": "/#contact"
+        }
+      ]
+    },
+    "home": {
+      "sections": {
+        "banner": true,
+        "skills": true,
+        "experience": true,
+        "project": true,
+        "education": true,
+        "contact": true
+      }
+    }
+  },
+  "personalInfo": {
+    "name": "Grisselle E. Lucio Ramírez",
+    "title": "Estudiante de Ingeniería en Tecnología de Software",
+    "location": "Monterrey, Nuevo León, México",
+    "bio": "Estudiante de 8vo semestre de Ingeniería en Tecnología de Software enfocada al desarrollo web y a la gestión de bases de datos. Tengo experiencia desarrollando aplicaciones web con roles y flujos de aprobación, y optimizando consultas SQL en un entorno corporativo."
+  },
+  "contactInfo": {
+    "email": "grisselle021@gmail.com",
+    "phone": "812 207 1765",
+    "linkedin": "https://www.linkedin.com/in/grisselle-lucio",
+    "github": "https://github.com/g-edss"
+  },
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Vue.js",
+        "React JS",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "Node.js",
+        "Express",
+        "PHP",
+        "Python"
+      ]
+    },
+    {
+      "category": "Bases de datos",
+      "items": [
+        "PostgreSQL",
+        "MySQL"
+      ]
+    },
+    {
+      "category": "Herramientas",
+      "items": [
+        "Git",
+        "GitHub",
+        "Docker",
+        "VS Code",
+        "Airflow",
+        "Office"
+      ]
+    }
+  ],
+  "softSkills": [
+    "Trabajo en equipo",
+    "Comunicación efectiva",
+    "Aprendizaje autónomo",
+    "Responsabilidad"
+  ],
+  "languages": [
+    {
+      "name": "Español",
+      "level": "Nativo"
+    },
+    {
+      "name": "Inglés",
+      "level": "TOEFL ITP 617"
+    },
+    {
+      "name": "Japonés",
+      "level": "N4"
+    }
+  ],
+  "workExperience": [
+    {
+      "id": "1",
+      "company": "Grupo Falabella",
+      "companyWebsite": "https://www.grupofalabella.com",
+      "role": "Prácticas Profesionales",
+      "startDate": "Marzo 2026",
+      "endDate": "Junio 2026",
+      "keyResponsibilities": [
+        "Colaboré en la recolección de documentación para auditorías internas.",
+        "Optimicé consultas SQL y procesos de ingesta de datos para agilizar el análisis de información."
+      ]
+    },
+    {
+      "id": "2",
+      "company": "FIME UANL",
+      "companyWebsite": "https://www.fime.uanl.mx",
+      "role": "Prácticas Profesionales",
+      "startDate": "Junio 2026",
+      "endDate": "Noviembre 2026",
+      "keyResponsibilities": [
+        "Participé en el desarrollo en equipo de WEB 360 de Calidad, una aplicación web para digitalizar el sistema de gestión de calidad de la facultad con Vue 3, Node.js/Express y PostgreSQL.",
+        "Implementé el control de acceso por roles, la navegación y las vistas dinámicas según el rol del usuario."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "title": "Sistema Web para Gestión de Calidad | FIME UANL",
+      "period": "Junio 2026 - Noviembre 2026",
+      "description": "Desarrollo en equipo de una aplicación web para digitalizar el sistema de gestión de calidad de la facultad. Implementé el control de acceso por roles, navegación y vistas dinámicas según el rol del usuario.",
+      "technologies": [
+        "Vue 3",
+        "Node.js",
+        "Express",
+        "PostgreSQL"
+      ],
+      "slug": "web-360-calidad",
+      "detail": {
+        "tagline": "Plataforma web para gestionar el sistema de calidad institucional de la FIME-UANL, sustituto de QualityWeb360.",
+        "status": "Entregado el 30 de noviembre de 2026 (versión 0.1.0)",
+        "overview": "WEB 360 de Calidad centraliza en una sola aplicación el control de documentos y registros, los procesos de la organización, las auditorías internas con sus hallazgos, las acciones correctivas y preventivas, las juntas con sus acuerdos y los indicadores de desempeño. Sustituye el manejo manual o disperso de la información de calidad por un flujo controlado y trazable.",
+        "myRole": "Participé en el desarrollo en equipo de la aplicación (cuatro integrantes, a cargo de la Ing. Valeria Diaz). Mi aportación principal fue el control de acceso por roles en el frontend: la navegación y las vistas dinámicas que cambian según el rol y los permisos del usuario.",
+        "stats": [
+          {
+            "value": "134",
+            "label": "endpoints REST"
+          },
+          {
+            "value": "51",
+            "label": "tablas de aplicación"
+          },
+          {
+            "value": "17",
+            "label": "vistas en el frontend"
+          },
+          {
+            "value": "5",
+            "label": "roles de usuario"
+          }
+        ],
+        "problems": [
+          "Mantener una sola versión vigente de cada documento, con historial de versiones y de cada decisión.",
+          "Gobernar los cambios documentales con solicitudes que pasan por responsable, revisor y aprobador.",
+          "Controlar las copias impresas de los documentos con folio, destinatario, vigencia, entrega y retiro.",
+          "Planear auditorías, registrar hallazgos con su evidencia y dar seguimiento hasta su cierre.",
+          "Administrar acciones correctivas y preventivas, y dar seguimiento a los acuerdos de las juntas.",
+          "Medir el desempeño de los procesos con indicadores, metas y mediciones periódicas."
+        ],
+        "flow": [
+          "Borrador",
+          "En revisión",
+          "Responsable",
+          "Revisor",
+          "Aprobador",
+          "Vigente"
+        ],
+        "flowCaption": "Ciclo de un documento: cualquiera de las tres figuras puede devolverlo a correcciones o rechazarlo. Al aprobar, la nueva versión queda como la única vigente.",
+        "modules": [
+          {
+            "name": "Control documental",
+            "description": "Alta de documentos con archivo, versiones, revisiones programadas, historial y códigos generados automáticamente."
+          },
+          {
+            "name": "Visor documental",
+            "description": "Consulta de documentos vigentes en PDF, el módulo principal del rol Visor."
+          },
+          {
+            "name": "Solicitudes",
+            "description": "Bandeja de solicitudes de alta, cambio y baja, y de copias controladas."
+          },
+          {
+            "name": "Almacén de registros",
+            "description": "Resguardo de registros con flujo de revisión y aprobación."
+          },
+          {
+            "name": "Auditorías",
+            "description": "Planeación, ejecución, hallazgos, informe y cierre, ligados a normas y criterios."
+          },
+          {
+            "name": "Acciones correctivas",
+            "description": "Seguimiento con evidencias y revisión final de acciones correctivas y preventivas."
+          },
+          {
+            "name": "Juntas",
+            "description": "Convocatoria, minuta, acuerdos y avances."
+          },
+          {
+            "name": "Indicadores",
+            "description": "Metas, frecuencia, sentido y captura de mediciones por proceso."
+          },
+          {
+            "name": "Procesos y normas",
+            "description": "Catálogo de procesos y de normas, con evaluación de cumplimiento de criterios."
+          },
+          {
+            "name": "Usuarios y permisos",
+            "description": "Altas, bajas lógicas, restablecimiento de contraseña y permisos individuales."
+          }
+        ],
+        "roles": [
+          {
+            "name": "Administrador General",
+            "description": "Administra usuarios, catálogos y auditorías; acceso a todos los módulos."
+          },
+          {
+            "name": "Responsable",
+            "description": "Crea documentos y registros, atiende solicitudes y captura mediciones."
+          },
+          {
+            "name": "Revisor",
+            "description": "Revisa las solicitudes asignadas y las avanza, devuelve o rechaza."
+          },
+          {
+            "name": "Aprobador",
+            "description": "Aprueba, devuelve o rechaza; la aprobación publica la versión."
+          },
+          {
+            "name": "Visor",
+            "description": "Solo consulta: tablero y documentos vigentes."
+          }
+        ],
+        "architecture": {
+          "summary": "Arquitectura cliente-servidor de tres capas en un monorepo: frontend en Vue 3, API REST en Node.js/Express y PostgreSQL 16, orquestados con Docker Compose en cinco contenedores.",
+          "stack": [
+            {
+              "layer": "Frontend",
+              "items": [
+                "Vue 3",
+                "Vue Router",
+                "Pinia",
+                "Vite",
+                "lucide-vue-next"
+              ]
+            },
+            {
+              "layer": "Backend",
+              "items": [
+                "Node.js 20",
+                "Express",
+                "JWT",
+                "bcrypt",
+                "multer",
+                "pdf-lib"
+              ]
+            },
+            {
+              "layer": "Datos",
+              "items": [
+                "PostgreSQL 16",
+                "SQL puro",
+                "Adminer"
+              ]
+            },
+            {
+              "layer": "Infraestructura",
+              "items": [
+                "Docker Compose",
+                "Gotenberg 8"
+              ]
+            }
+          ]
+        },
+        "decisions": [
+          {
+            "title": "Autorización por permisos individuales",
+            "description": "Cada usuario tiene su propio conjunto de módulos y acciones, inicializado según su rol y ajustable por el administrador. La interfaz solo muestra lo permitido, y el API valida cada petición."
+          },
+          {
+            "title": "Backend por capas y SQL puro",
+            "description": "routes → controllers → services → db, con consultas parametrizadas y sin ORM, lo que da control total sobre el SQL."
+          },
+          {
+            "title": "Migraciones automáticas",
+            "description": "El backend aplica las migraciones pendientes al iniciar, cada una en su transacción y con un candado asesor de PostgreSQL."
+          },
+          {
+            "title": "Integridad en operaciones críticas",
+            "description": "Aprobaciones y cierres usan transacciones y bloqueos de fila (SELECT ... FOR UPDATE) para evitar condiciones de carrera."
+          },
+          {
+            "title": "Sesiones revocables",
+            "description": "El JWT incluye una versión de sesión: al restablecer una contraseña, todos los tokens anteriores dejan de ser válidos."
+          },
+          {
+            "title": "Conversión a PDF y trazabilidad",
+            "description": "Gotenberg convierte documentos de Office e imágenes a PDF, y cada versión guarda una huella SHA-256 para verificar su integridad."
+          }
+        ],
+        "deliverable": "El proyecto se entregó con una documentación técnica de 90 páginas que cubre la instalación, la operación, el modelo de datos, el catálogo de la API y la guía para extender el sistema, con la que el equipo receptor puede operarlo sin depender del equipo inicial.",
+        "gallery": [
+          {
+            "src": "/assets/web360/inicio.webp",
+            "alt": "Tablero de inicio",
+            "caption": "Pendientes del usuario: solicitudes, hallazgos, acciones correctivas, acuerdos y revisiones documentales.",
+            "width": 1400,
+            "height": 754
+          },
+          {
+            "src": "/assets/web360/solicitudes.webp",
+            "alt": "Solicitudes y cambios",
+            "caption": "Flujo de solicitud de cambios o bajas, con revisión y aprobación.",
+            "width": 1400,
+            "height": 751
+          },
+          {
+            "src": "/assets/web360/auditorias.webp",
+            "alt": "Auditorías internas",
+            "caption": "Flujo de planeación, ejecución, seguimiento de hallazgos y cierre.",
+            "width": 1400,
+            "height": 754
+          },
+          {
+            "src": "/assets/web360/juntas.webp",
+            "alt": "Juntas y sesiones",
+            "caption": "Convocatoria de juntas, minuta y seguimiento de acuerdos.",
+            "width": 1400,
+            "height": 754
+          },
+          {
+            "src": "/assets/web360/normas.webp",
+            "alt": "Catálogo de normas",
+            "caption": "Administración de normas y de un catálogo independiente de criterios.",
+            "width": 1400,
+            "height": 753
+          },
+          {
+            "src": "/assets/web360/login.webp",
+            "alt": "Inicio de sesión",
+            "caption": "Pantalla de acceso con correo institucional y contraseña.",
+            "width": 1400,
+            "height": 753
+          }
+        ],
+        "problemsTitle": "Qué resuelve",
+        "flowTitle": "Flujo documental",
+        "modulesTitle": "Módulos",
+        "rolesTitle": "Roles de usuario",
+        "decisionsTitle": "Decisiones técnicas",
+        "deliverableTitle": "Entrega"
+      }
+    },
+    {
+      "id": "2",
+      "title": "CD Wonderland | Tienda web de discos",
+      "period": "Agosto 2024 - Noviembre 2024",
+      "description": "Desarrollé interfaces web responsivas e implementé una base de datos relacional para la gestión de ventas y la administración de la web.",
+      "technologies": [
+        "PHP",
+        "JavaScript",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "slug": "cd-wonderland",
+      "code_repo_url": "https://github.com/g-edss/cdwonderland",
+      "detail": {
+        "tagline": "Tienda en línea de discos con catálogo por artistas, géneros y ediciones especiales, carrito de compras y panel de administración.",
+        "status": "Proyecto final del Laboratorio de Programación Web, FIME UANL (agosto - diciembre 2024)",
+        "overview": "CD Wonderland es una plataforma para comprar discos: el cliente explora el catálogo por artista, género o edición especial, guarda sus discos en un carrito, se registra y completa su compra con dirección de entrega y pago con tarjeta. El administrador mantiene el catálogo, consulta clientes y pedidos desde un panel propio. Lo desarrollamos en equipo (Equipo Rocket) en tres fases: diseño, base de datos y programación.",
+        "myRole": "Trabajé en las tres fases con mi equipo: el diseño de pantallas y flujo, la base de datos relacional en MySQL con phpMyAdmin y la programación de las interfaces responsivas con Bootstrap, conectadas a la base con PHP.",
+        "stats": [
+          {
+            "value": "3",
+            "label": "integrantes en el equipo"
+          },
+          {
+            "value": "10",
+            "label": "tablas en la base de datos"
+          },
+          {
+            "value": "2",
+            "label": "roles: cliente y administrador"
+          },
+          {
+            "value": "6",
+            "label": "secciones del panel de administración"
+          }
+        ],
+        "problemsTitle": "Qué busca resolver",
+        "problems": [
+          "Que quien compra discos pueda encontrarlos fácil, por artista, género o edición especial.",
+          "Ofrecer un carrito sencillo con pago con tarjeta y dirección para recibir el pedido en cualquier parte del país.",
+          "Dar a cada cliente una cuenta con su historial de compras.",
+          "Que el administrador gestione el catálogo (artistas, géneros, discos) y vea clientes, pedidos y ventas sin tocar la base de datos."
+        ],
+        "flowTitle": "Fases del proyecto",
+        "flow": [
+          "Tema y roles",
+          "Diagrama de flujo",
+          "Bosquejos",
+          "Base de datos",
+          "Programación",
+          "Documentación"
+        ],
+        "flowCaption": "Fase 1 (diseño) el 22 de septiembre, fase 2 (base de datos) el 4 de noviembre y producto final el 18 de noviembre de 2024.",
+        "modulesTitle": "Funcionalidades",
+        "modules": [
+          {
+            "name": "Catálogo",
+            "description": "Artistas, géneros y ediciones especiales, con tarjetas que hacen zoom al pasar el cursor."
+          },
+          {
+            "name": "Cuenta de cliente",
+            "description": "Registro e inicio de sesión con validación de campos y contraseñas de al menos 8 caracteres."
+          },
+          {
+            "name": "Carrito y compra",
+            "description": "Agregar discos con cantidad, eliminarlos y completar la compra con datos de entrega y pago."
+          },
+          {
+            "name": "Panel de administrador",
+            "description": "CRUD de artistas, géneros, discos y administradores, más listas de clientes y pedidos."
+          },
+          {
+            "name": "Reportes de ventas",
+            "description": "Resumen de ingreso total, número de pedidos y discos vendidos por periodo, contemplado en el diseño."
+          }
+        ],
+        "rolesTitle": "Roles de usuario",
+        "roles": [
+          {
+            "name": "Cliente registrado",
+            "description": "Explora el catálogo, usa el carrito, compra y consulta su historial."
+          },
+          {
+            "name": "Visitante",
+            "description": "Consulta discos y la sección Nosotros, pero necesita iniciar sesión para comprar."
+          },
+          {
+            "name": "Administrador",
+            "description": "Agrega, modifica y elimina contenido, y revisa clientes, pedidos y reportes."
+          }
+        ],
+        "architectureTitle": "Tecnologías y herramientas",
+        "architecture": {
+          "summary": "Sitio en PHP que lee y escribe en MySQL, con sesiones para el carrito y el acceso del administrador, y diseño responsivo con Bootstrap.",
+          "stack": [
+            {
+              "layer": "Frontend",
+              "items": [
+                "HTML",
+                "CSS",
+                "Bootstrap 5",
+                "JavaScript"
+              ]
+            },
+            {
+              "layer": "Backend",
+              "items": [
+                "PHP"
+              ]
+            },
+            {
+              "layer": "Datos",
+              "items": [
+                "MySQL",
+                "phpMyAdmin"
+              ]
+            },
+            {
+              "layer": "Entorno",
+              "items": [
+                "Laragon",
+                "Visual Studio Code",
+                "GitHub"
+              ]
+            }
+          ]
+        },
+        "decisionsTitle": "Decisiones de diseño",
+        "decisions": [
+          {
+            "title": "Catálogos en tablas aparte",
+            "description": "Roles, tipo de disco (regular o especial) y estado de compra (entregado o pendiente) viven en tablas de catálogo."
+          },
+          {
+            "title": "Llaves compuestas",
+            "description": "El carrito (usuario y disco) y el detalle de compra (compra y disco) evitan duplicados y guardan la cantidad."
+          },
+          {
+            "title": "Sesiones en PHP",
+            "description": "El carrito y el historial solo existen con sesión iniciada; si no hay sesión, se muestra una alerta y se regresa a la página anterior."
+          },
+          {
+            "title": "JavaScript mínimo",
+            "description": "Se usa solo para alertas y redirecciones; la lógica vive en PHP y MySQL."
+          }
+        ],
+        "deliverableTitle": "Entregable",
+        "deliverable": "Producto Integrador de Aprendizaje del laboratorio, entregado el 18 de noviembre de 2024 con documentación técnica y de usuario, y el código publicado en GitHub.",
+        "gallery": [
+          {
+            "src": "/assets/cdwonderland/artistas.webp",
+            "alt": "¡Artistas!",
+            "caption": "Lista de artistas con su imagen; al pasar el cursor la tarjeta hace zoom y lleva a sus discos.",
+            "width": 1400,
+            "height": 757
+          },
+          {
+            "src": "/assets/cdwonderland/generos.webp",
+            "alt": "Géneros",
+            "caption": "Rock, Pop, Metal, Indie y Rap, cada uno con su imagen representativa.",
+            "width": 1400,
+            "height": 753
+          },
+          {
+            "src": "/assets/cdwonderland/discos-artista.webp",
+            "alt": "Discos de un artista",
+            "caption": "Lista de discos de Marilyn Manson, con portada y nombre del álbum.",
+            "width": 1400,
+            "height": 753
+          },
+          {
+            "src": "/assets/cdwonderland/info-disco.webp",
+            "alt": "Información del disco",
+            "caption": "Portada, artista, precio, descripción y selector de cantidad para agregar al carrito.",
+            "width": 1400,
+            "height": 752
+          },
+          {
+            "src": "/assets/cdwonderland/cuenta.webp",
+            "alt": "Cuenta",
+            "caption": "Registro e inicio de sesión de clientes, con validación de campos y contraseñas de al menos 8 caracteres.",
+            "width": 1400,
+            "height": 753
+          },
+          {
+            "src": "/assets/cdwonderland/nosotros.webp",
+            "alt": "Nosotros",
+            "caption": "Presentación de la tienda y de los propósitos de la página.",
+            "width": 1400,
+            "height": 763
+          },
+          {
+            "src": "/assets/cdwonderland/admin-artistas.webp",
+            "alt": "Administrador: artistas",
+            "caption": "CRUD de artistas: formulario de alta con imagen y tabla con botones Editar y Eliminar.",
+            "width": 1400,
+            "height": 763
+          },
+          {
+            "src": "/assets/cdwonderland/admin-discos.webp",
+            "alt": "Administrador: discos",
+            "caption": "CRUD de discos con tipo, género, artista, descripción, precio y portada.",
+            "width": 1400,
+            "height": 759
+          },
+          {
+            "src": "/assets/cdwonderland/admin-modificar.webp",
+            "alt": "Administrador: modificar disco",
+            "caption": "Formulario con los datos actuales del disco para actualizarlos y guardar cambios.",
+            "width": 1400,
+            "height": 752
+          }
+        ]
+      }
+    },
+    {
+      "id": "3",
+      "title": "ALKG2 | Sistema de inventario para Lapidaria Aguirre",
+      "period": "Agosto 2025 - Noviembre 2025",
+      "description": "Sistema web para administrar el proceso de venta y el inventario del negocio Lapidaria Aguirre. Implementé la base de datos relacional en MySQL para el control de inventario y ventas.",
+      "technologies": [
+        "MySQL",
+        "phpMyAdmin",
+        "HTML",
+        "CSS",
+        "Scrum"
+      ],
+      "slug": "alkg2",
+      "detail": {
+        "tagline": "Sistema web para administrar el proceso de venta y el inventario de la Lapidaria Aguirre, un negocio real de piedras.",
+        "status": "Proyecto de Administración de Proyectos de Software, FIME UANL (agosto - diciembre 2025)",
+        "overview": "ALKG2 busca agilizar las ventas y el control de existencias de la Lapidaria Aguirre. Los clientes consultan el catálogo de piedras, hacen su pedido directamente en la página y reciben un ticket digital, mientras que el administrador del negocio gestiona las piedras en existencia y los pedidos. Lo desarrollamos en equipo con metodología Scrum y con el dueño del negocio como asesor externo.",
+        "myRole": "Fui Product Owner del equipo. Configuré la base de datos relacional en MySQL con phpMyAdmin y escribí el script SQL principal que crea todas las tablas del sistema, y fui el contacto principal con el dueño de la Lapidaria Aguirre para levantar y validar los requisitos.",
+        "stats": [
+          {
+            "value": "7",
+            "label": "integrantes en el equipo"
+          },
+          {
+            "value": "6",
+            "label": "sprints de 2 semanas"
+          },
+          {
+            "value": "13",
+            "label": "semanas de duración"
+          },
+          {
+            "value": "4",
+            "label": "módulos principales"
+          }
+        ],
+        "problemsTitle": "Qué busca resolver",
+        "problems": [
+          "El traspapeleo de órdenes, con un registro digital de los pedidos de los clientes.",
+          "El control del inventario de piedras en existencia, con altas y bajas.",
+          "El tiempo de espera en tienda, porque el cliente hace su pedido directamente y recibe un ticket digital.",
+          "El alcance limitado del negocio, al darle una página donde mostrar sus productos, su historia y su contacto."
+        ],
+        "flowTitle": "Cronograma por sprints",
+        "flow": [
+          "Kick-Off",
+          "Requisitos",
+          "Alcance",
+          "Frontend",
+          "Base de datos",
+          "Pruebas",
+          "Cierre y documentación"
+        ],
+        "flowCaption": "Seis sprints de dos semanas con metodología Scrum, del 18 de agosto al 16 de noviembre de 2025.",
+        "modulesTitle": "Funcionalidades",
+        "modules": [
+          {
+            "name": "Catálogo de productos",
+            "description": "Consulta de las piedras disponibles con filtros."
+          },
+          {
+            "name": "Registro e inicio de sesión",
+            "description": "Alta de clientes y acceso al sistema."
+          },
+          {
+            "name": "Carrito y ticket digital",
+            "description": "El cliente arma su pedido y recibe un ticket."
+          },
+          {
+            "name": "Módulo de administrador",
+            "description": "Altas y bajas de productos, consulta de pedidos y modificación de la fecha de recolección."
+          }
+        ],
+        "rolesTitle": "Equipo y roles Scrum",
+        "roles": [
+          {
+            "name": "Asesor externo",
+            "description": "El dueño del negocio: aportó datos y requisitos, y opinó sobre los avances durante todo el semestre."
+          },
+          {
+            "name": "Scrum Master",
+            "description": "Verificó la metodología y supervisó los avances del sistema."
+          },
+          {
+            "name": "Product Owner",
+            "description": "Mi rol: base de datos, script SQL principal y comunicación con el dueño."
+          },
+          {
+            "name": "Developers y testers",
+            "description": "Cinco integrantes a cargo de interfaces, arquitectura de datos, carrito y ticket, y módulo de administrador."
+          }
+        ],
+        "architectureTitle": "Tecnologías y herramientas",
+        "architecture": {
+          "summary": "Aplicación web que corre en un servidor local, con la base de datos MySQL centralizada como única fuente de verdad.",
+          "stack": [
+            {
+              "layer": "Frontend",
+              "items": [
+                "HTML",
+                "CSS"
+              ]
+            },
+            {
+              "layer": "Datos",
+              "items": [
+                "MySQL",
+                "phpMyAdmin"
+              ]
+            },
+            {
+              "layer": "Entorno",
+              "items": [
+                "Laragon",
+                "Visual Studio Code",
+                "Windows 11"
+              ]
+            },
+            {
+              "layer": "Colaboración",
+              "items": [
+                "GitHub",
+                "MS Teams",
+                "WhatsApp"
+              ]
+            }
+          ]
+        },
+        "decisionsTitle": "Gestión del proyecto",
+        "decisions": [
+          {
+            "title": "Scrum",
+            "description": "Sprints de dos semanas con planeación, stand-ups de 10 minutos y revisión con retrospectiva al cierre de cada uno."
+          },
+          {
+            "title": "Base de datos como fuente de verdad",
+            "description": "Una base centralizada y pruebas de integración continuas para reducir los fallos entre módulos."
+          },
+          {
+            "title": "Gestión de riesgos",
+            "description": "Para evitar datos de productos incorrectos, hicimos una carga y validación inicial junto con el dueño."
+          },
+          {
+            "title": "Alcance documentado",
+            "description": "Documentamos el alcance inicial y tuvimos reuniones periódicas para gestionar los cambios de requisitos."
+          }
+        ],
+        "deliverableTitle": "Entregables",
+        "deliverable": "El plan contempla una versión con al menos el 60% de la funcionalidad el 13 de octubre de 2025 y una versión final al 100%. También incluye un manual técnico y de usuario, y la capacitación de una persona del negocio en el uso del sistema.",
+        "gallery": [
+          {
+            "src": "/assets/alkg2/inicio.webp",
+            "alt": "Página de inicio",
+            "caption": "Bienvenida al negocio y selección de piedras con sus usos espirituales.",
+            "width": 1400,
+            "height": 760
+          },
+          {
+            "src": "/assets/alkg2/nosotros.webp",
+            "alt": "Sobre nosotros",
+            "caption": "Misión, visión y valores del negocio.",
+            "width": 1400,
+            "height": 761
+          },
+          {
+            "src": "/assets/alkg2/contacto.webp",
+            "alt": "Contacto",
+            "caption": "Formulario de mensaje, dirección y horario de atención.",
+            "width": 1400,
+            "height": 756
+          },
+          {
+            "src": "/assets/alkg2/login.webp",
+            "alt": "Inicio de sesión",
+            "caption": "Acceso de clientes con correo y contraseña.",
+            "width": 1400,
+            "height": 750
+          }
+        ]
+      },
+      "code_repo_url": "https://github.com/g-edss/ALKG2"
+    }
+  ],
+  "education": [
+    {
+      "id": "1",
+      "institution": "Facultad de Ingeniería Mecánica y Eléctrica - UANL",
+      "degree": "Ingeniería en Tecnología de Software",
+      "description": "Actualmente cursando el 8vo semestre.",
+      "startDate": "Enero 2023",
+      "endDate": "Diciembre 2027"
+    },
+    {
+      "id": "2",
+      "institution": "Centro de Idiomas - UANL",
+      "degree": "Idioma Japonés",
+      "description": "Nivel actual: JLPT N4.",
+      "startDate": "Enero 2024",
+      "endDate": "Diciembre 2026"
+    }
+  ]
+}
