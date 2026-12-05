@@ -1,7 +1,7 @@
 # Logsfolio – Free tailwind CSS & Next.js Portfolio Website Template
 #### Preview
 
- - 
+ - https://digital-portfolio-grisselle-lucio.vercel.app/
 
 
 ## Getting Started
